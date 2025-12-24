@@ -1,0 +1,13 @@
+public class Main {
+    public static void main(String[] args) {
+        Bank bank = new Bank();
+
+        Thread t1 = new Thread(bank, "Thread1");
+        Thread t2 = new Thread(bank, "Thread2");
+        Thread t3 = new Thread(bank, "Thread3");
+
+        t1.start();
+        t2.start();
+        t3.start();
+    }
+}
